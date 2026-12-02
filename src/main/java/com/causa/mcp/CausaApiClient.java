@@ -138,7 +138,7 @@ public interface CausaApiClient {
         @JsonProperty("root_cause")            String rootCause,
         @JsonProperty("evidences")             List<String> evidences,
         @JsonProperty("supporting_logs")       List<String> supportingLogs,
-        @JsonProperty("rca_confidence_score")  Double rcaConfidenceScore,
+        @JsonProperty("confidence_score")      Double confidenceScore,
         @JsonProperty("confidence_summary")    String confidenceSummary,
         @JsonProperty("recommendations")       List<RecommendationInfo> recommendations,
         @JsonProperty("llm_notes")             String llmNotes
